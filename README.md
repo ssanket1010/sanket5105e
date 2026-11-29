@@ -1,7 +1,4 @@
 - 👋 Hi, I’m @sanket5105e
-- 👀 I’m interested in Learning New Languages
-- 🌱 I’m currently learning Web Development
-- 💞️ I’m looking to collaborate on Web designing
 - 📫 U Can contact me on Sanketlokhande589@gmail.com
 
 <!---
